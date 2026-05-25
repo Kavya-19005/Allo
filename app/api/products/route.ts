@@ -9,7 +9,7 @@ export async function GET() {
     },
   })
 
-  const result = inventories.map((item) => ({
+  const result = inventories.map((item: any) => ({
     id: item.id,
     productId: item.productId,
     warehouseId: item.warehouseId,
